@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+TestResults/
+*.suo
+
+# System
+.DS_Store
+Thumbs.db
